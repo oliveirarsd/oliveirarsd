@@ -2,7 +2,7 @@
 
 # Cauã Vinicius
 
-**Desenvolvedor brasileiro · @pocoyocvo**
+**Desenvolvedor brasileiro · @Oliveirarsd**
 
 Desenvolvimento de sistemas multiplayer, ferramentas para jogos e interfaces.
 
@@ -18,7 +18,7 @@ Desenvolvimento de sistemas multiplayer, ferramentas para jogos e interfaces.
 
 ## Sobre mim
 
-Sou Cauã Vinicius, conhecido na comunidade como **Pocoyocvo**. Desenvolvo soluções para servidores multiplayer, sistemas de roleplay, launchers personalizados e ferramentas de desenvolvimento.
+Sou Cauã Vinicius, conhecido na comunidade como **oliveirarsd**. Desenvolvo soluções para servidores multiplayer, sistemas de roleplay, launchers personalizados e ferramentas de desenvolvimento.
 
 Tenho interesse em arquitetura de software, integração de interfaces e otimização de sistemas. Busco construir soluções organizadas e eficientes, com atenção à experiência do usuário.
 
